@@ -23,3 +23,12 @@ def test_to_rows_respects_start():
     h = pd.DataFrame({"Open": [1, 2], "High": [1, 2], "Low": [1, 2], "Close": [1, 2], "Adj Close": [1, 2],
                       "Volume": [10, 10], "Stock Splits": [0, 0]}, index=idx)
     assert list(yahoo_feed.to_rows(h, "285A", "2026-11-28")["Code"]) == ["285A0"]
+
+
+def test_drop_unfinished_today_before_close():
+    df = pd.DataFrame({"Date": ["2026-12-16", "2026-12-17"], "Code": ["72030"] * 2})
+    jst = yahoo_feed.JST
+    noon = pd.Timestamp("2026-12-17 12:30").to_pydatetime().replace(tzinfo=jst)
+    late = pd.Timestamp("2026-12-17 18:30").to_pydatetime().replace(tzinfo=jst)
+    assert list(yahoo_feed.drop_unfinished(df, noon)["Date"]) == ["2026-12-16"]
+    assert list(yahoo_feed.drop_unfinished(df, late)["Date"]) == ["2026-12-16", "2026-12-17"]

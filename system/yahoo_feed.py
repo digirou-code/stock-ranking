@@ -100,6 +100,13 @@ def fetch_bars(codes4: list[str], start: str, chunk: int = 200) -> pd.DataFrame:
     return pd.concat(out, ignore_index=True) if out else pd.DataFrame(columns=store.BAR_COLS)
 
 
+def drop_unfinished(df: pd.DataFrame, now_jst: dt.datetime) -> pd.DataFrame:
+    """16:00 JST より前なら、今日の日付の行 (場中の途中の値) を除く"""
+    if now_jst.hour >= 16:
+        return df
+    return df[df["Date"] < now_jst.date().isoformat()]
+
+
 def update(days_back: int = 650) -> list[str]:
     """最後に保存した日の翌日から今日までを追記し、追加した日付を返す"""
     codes4 = fetch_listed()
@@ -116,7 +123,12 @@ def update(days_back: int = 650) -> list[str]:
     df = fetch_bars(codes4 + list(EXTRA), start.isoformat())
     if df.empty:
         return []
-    # 当日分は全銘柄の半分以上がそろった日だけ (場中・取得失敗の日を入れない)
+    # 場中や引け直後に動かすと Yahoo は今日の途中の値を返す。それを保存すると次回は明日から取るので
+    # 今日の分は 16:00 JST を過ぎてからだけ入れる
+    df = drop_unfinished(df, dt.datetime.now(JST))
+    if df.empty:
+        return []
+    # 当日分は全銘柄の半分以上がそろった日だけ (取得失敗の日を入れない)
     n = df.groupby("Date")["Code"].count()
     keep = n[n >= n.max() * 0.5].index
     df = df[df["Date"].isin(keep)].copy()

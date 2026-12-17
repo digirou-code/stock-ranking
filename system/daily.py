@@ -65,12 +65,20 @@ def plan_buys(p, T, sleeves, sc, res, i, gap_limit):
         stopped = False
     scale = 0.0 if stopped else (0.5 if sc.dd_half is not None and dd <= sc.dd_half else 1.0)
     cash = res["cash"]
-    held = {h["j"] for h in res["held"]}
+    # 今日の引けまでに手仕舞った保有は、明日の寄りの前に枠と現金が戻る (エンジンと同じ)
+    still = []
+    for h in res["held"]:
+        t = h["t"]
+        if max(t["xa"], t["xb"]) <= i:
+            cash += (h["na"] * (1 + t["ra"]) + h["nb"] * (1 + t["rb"])) * t["ent_raw"] * (1 - t["c1"])
+        else:
+            still.append(h)
+    held = {h["j"] for h in still}
     out = []
     if scale == 0:
         return out, scale
     for s in sleeves:
-        n_s = sum(1 for h in res["held"] if h["s"] == s.name)
+        n_s = sum(1 for h in still if h["s"] == s.name)
         row = s.keys[i]
         ok = np.flatnonzero(np.isfinite(row))
         for j in ok[np.argsort(-row[ok], kind="stable")][: s.max_cands]:

@@ -74,6 +74,8 @@ def total_return_close(p, code: str) -> tuple[np.ndarray, bool]:
     sym = SYMS.get(code)
     try:
         rows = fetch(sym) if sym else None
+        if rows and rows[-1][0] < p.dates[-1]:  # 保存分が古ければ取り直す (Actions のキャッシュに残った古い値で日経が横ばいになるのを防ぐ)
+            rows = fetch(sym, refresh=True)
     except Exception:  # noqa: BLE001  ネットワークが無いときは配当なしで続ける
         rows = None
     if rows:

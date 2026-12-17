@@ -1,5 +1,10 @@
 # 事前登録した設定。バックテストを回す前にこのファイルをコミットし、結果を見てから数値を変えない。
 
+[data]
+# 日次バッチの日足の取得元。2026-12 に J-Quants Standard を解約したため "yahoo" (JPX 銘柄一覧 + Yahoo)。
+# "jquants" に戻せば J-Quants API を使う。バックテストは PC の J-Quants データのまま (この設定は使わない)
+source = "yahoo"
+
 [capital]
 initial_yen = 30_000_000
 cash_buffer = 0.03          # 総資産のこの割合は常に現金で残す

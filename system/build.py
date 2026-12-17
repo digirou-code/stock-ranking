@@ -9,7 +9,7 @@ from . import config, features, fins, store
 
 def build(force: bool = False, end: str | None = None):
     src = [os.path.join(config.data_dir(), f"{n}.parquet") for n in ("bars", "fins")]
-    stamp = tuple(os.path.getmtime(s) for s in src) + (end,)
+    stamp = tuple(os.path.getmtime(s) if os.path.exists(s) else 0 for s in src) + (end,)
     cache = os.path.join(config.data_dir(), "_built.pkl")
     if not force and os.path.exists(cache):
         with open(cache, "rb") as f:

@@ -28,14 +28,18 @@ def combine(items: list[np.ndarray], weights: list[float] | None = None, min_cov
 
 
 class Strategies:
-    def __init__(self, p: Panel, T: dict, fp: FinPanel, cfg: dict, exclude_no_fins: bool | None = None):
+    def __init__(self, p: Panel, T: dict, fp: FinPanel, cfg: dict, exclude_no_fins: bool | None = None,
+                 listed: list[str] | None = None):
         self.p, self.T, self.fp, self.cfg = p, T, fp, cfg
         u = cfg["universe"]
         ex = u["exclude_no_fins"] if exclude_no_fins is None else exclude_no_fins
         self.pv = fp.price_values(p.C)
         self.live = T["nbar"] >= u["min_bars"]
         self.liquid = self.live & (T["to20"] >= u["min_turnover_oku"])
-        if ex:
+        if listed:  # 日次 (Yahoo): 財務データの代わりに、今の上場銘柄一覧 (内国株) にあるものだけ
+            ok = set(listed)
+            self.liquid &= np.array([c in ok for c in p.codes])[None, :]
+        elif ex:
             self.liquid &= fp.has_stmt[None, :]
 
     # ------------------------------------------------ L: 売買代金順 (B2 と同じ)

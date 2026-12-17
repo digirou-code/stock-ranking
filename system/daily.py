@@ -21,7 +21,10 @@ from . import benchmark, build, config, engine, report, store, strategies
 from .backtest.run import sim_cfg
 
 
-def fetch_updates(days_back: int = 420) -> list[str]:
+def fetch_updates(cfg: dict, days_back: int = 420) -> list[str]:
+    if cfg.get("data", {}).get("source") == "yahoo":
+        from . import yahoo_feed
+        return yahoo_feed.update()
     from .jq_client import JQuants
     cli = JQuants()
     last = store.last_date()
@@ -160,9 +163,13 @@ def main():
     ap.add_argument("--mail", action="store_true")
     args = ap.parse_args()
     cfg = config.load()
-    fetched = [] if args.no_fetch else fetch_updates()
+    fetched = [] if args.no_fetch else fetch_updates(cfg)
     p, T, fp = build.build(end=args.asof)
-    st = strategies.Strategies(p, T, fp, cfg)
+    listed = None
+    if cfg.get("data", {}).get("source") == "yahoo":
+        from . import yahoo_feed
+        listed = yahoo_feed.load_listed_codes() or None
+    st = strategies.Strategies(p, T, fp, cfg, listed=listed)
     i = len(p.dates) - 1
     start = args.start or cfg["paper"]["start_date"]
     first = min(bisect.bisect_left(p.dates, start), i)

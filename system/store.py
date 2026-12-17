@@ -151,7 +151,8 @@ def load_panel(start: str | None = None, end: str | None = None) -> Panel:
 
 
 def load_fins() -> pd.DataFrame:
-    return pd.read_parquet(_path("fins"))
+    p = _path("fins")
+    return pd.read_parquet(p) if os.path.exists(p) else pd.DataFrame(columns=["Code", "DiscDate", "DiscTime", "DocType"])
 
 
 def load_earnings() -> pd.DataFrame:

@@ -49,7 +49,8 @@ class JQuants:
             if r.status_code == 429 or r.status_code >= 500:
                 time.sleep(min(120, 5 * 2 ** k))
                 continue
-            r.raise_for_status()
+            if r.status_code >= 400:  # J-Quants は理由を本文で返すので、それごと止める
+                raise RuntimeError(f"J-Quants {r.status_code} {url}?{params}: {r.text[:500]}")
             return r.json()
         r.raise_for_status()
         return {}

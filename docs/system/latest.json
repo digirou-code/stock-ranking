@@ -1,42 +1,42 @@
 {
- "asof": "2026-12-21",
- "generated_at": "2026-12-22T17:06:49",
+ "asof": "2026-12-22",
+ "generated_at": "2026-12-23T16:52:04",
  "mode": "紙上運用",
  "paper_start": "2026-11-02",
- "value": 31693637.86800001,
+ "value": 31350655.66800001,
  "initial": 30000000.0,
- "cash": 1057644.5280000102,
+ "cash": 2128407.1680000112,
  "perf": [
   {
    "label": "当日",
-   "mine": 2.81,
-   "nikkei": 0.0,
-   "diff": 2.81
+   "mine": -1.08,
+   "nikkei": 1.15,
+   "diff": -2.23
   },
   {
    "label": "月初来",
-   "mine": 7.46,
-   "nikkei": 0.66,
-   "diff": 6.8
+   "mine": 6.3,
+   "nikkei": 1.81,
+   "diff": 4.49
   },
   {
    "label": "年初来",
-   "mine": 5.65,
-   "nikkei": -4.29,
-   "diff": 9.94
+   "mine": 4.5,
+   "nikkei": -3.2,
+   "diff": 7.7
   },
   {
    "label": "開始来",
-   "mine": 5.65,
-   "nikkei": -4.29,
-   "diff": 9.94
+   "mine": 4.5,
+   "nikkei": -3.2,
+   "diff": 7.7
   }
  ],
- "dd": -0.00413173302497194,
+ "dd": -0.014908819913509452,
  "brake_scale": 1.0,
- "open_risk_pct": 0.11009338891711726,
+ "open_risk_pct": 0.1058051236671826,
  "sleeve_mv": {
-  "L": 25183500.0
+  "L": 27605700.0
  },
  "orders": {
   "buy": [],
@@ -49,12 +49,12 @@
     "shares": 800,
     "remaining": 800,
     "entry_px": 3290.0,
-    "last": 3440.0,
-    "pnl_pct": 4.6,
+    "last": 3573.0,
+    "pnl_pct": 8.6,
     "stop": 3092.6,
     "take1": 3948.0,
     "take2": 4606.0,
-    "days_left": 5,
+    "days_left": 4,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -66,12 +66,12 @@
     "shares": 1000,
     "remaining": 500,
     "entry_px": 2743.0,
-    "last": 3410.0,
-    "pnl_pct": 24.3,
+    "last": 3464.0,
+    "pnl_pct": 26.3,
     "stop": 2578.4,
     "take1": null,
     "take2": 3840.2,
-    "days_left": 5,
+    "days_left": 4,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -83,12 +83,12 @@
     "shares": 100,
     "remaining": 100,
     "entry_px": 37060.0,
-    "last": 40300.0,
-    "pnl_pct": 8.7,
+    "last": 39250.0,
+    "pnl_pct": 5.9,
     "stop": 34836.4,
     "take1": 44472.0,
     "take2": 51884.0,
-    "days_left": 19,
+    "days_left": 18,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -100,12 +100,12 @@
     "shares": 300,
     "remaining": 300,
     "entry_px": 7714.0,
-    "last": 8545.0,
-    "pnl_pct": 10.8,
+    "last": 8270.0,
+    "pnl_pct": 7.2,
     "stop": 7251.2,
     "take1": 9256.8,
     "take2": 10799.6,
-    "days_left": 19,
+    "days_left": 18,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -117,12 +117,12 @@
     "shares": 1200,
     "remaining": 1200,
     "entry_px": 2287.0,
-    "last": 2470.0,
-    "pnl_pct": 8.0,
+    "last": 2403.0,
+    "pnl_pct": 5.1,
     "stop": 2149.8,
     "take1": 2744.4,
     "take2": 3201.8,
-    "days_left": 19,
+    "days_left": 18,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -134,12 +134,12 @@
     "shares": 100,
     "remaining": 100,
     "entry_px": 26220.0,
-    "last": 29975.0,
-    "pnl_pct": 14.3,
+    "last": 28885.0,
+    "pnl_pct": 10.2,
     "stop": 24646.8,
     "take1": 31464.0,
     "take2": 36708.0,
-    "days_left": 22,
+    "days_left": 21,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -151,12 +151,12 @@
     "shares": 300,
     "remaining": 300,
     "entry_px": 7482.0,
-    "last": 7825.0,
-    "pnl_pct": 4.6,
+    "last": 7653.0,
+    "pnl_pct": 2.3,
     "stop": 7033.1,
     "take1": 8978.4,
     "take2": 10474.8,
-    "days_left": 22,
+    "days_left": 21,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -168,12 +168,12 @@
     "shares": 1000,
     "remaining": 1000,
     "entry_px": 2930.5,
-    "last": 3046.0,
-    "pnl_pct": 3.9,
+    "last": 3042.0,
+    "pnl_pct": 3.8,
     "stop": 2754.7,
     "take1": 3516.6,
     "take2": 4102.7,
-    "days_left": 22,
+    "days_left": 21,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -185,12 +185,29 @@
     "shares": 300,
     "remaining": 300,
     "entry_px": 8379.0,
-    "last": 9260.0,
-    "pnl_pct": 10.5,
+    "last": 9181.0,
+    "pnl_pct": 9.6,
     "stop": 7876.3,
     "take1": 10054.8,
     "take2": 11730.6,
-    "days_left": 22,
+    "days_left": 21,
+    "time_exit_tomorrow": false,
+    "near_stop": false,
+    "earnings": null
+   },
+   {
+    "sleeve": "L",
+    "code": "285A0",
+    "entry": "2026-12-22",
+    "shares": 300,
+    "remaining": 300,
+    "entry_px": 9200.0,
+    "last": 9150.0,
+    "pnl_pct": -0.5,
+    "stop": 8648.0,
+    "take1": 11040.0,
+    "take2": 12880.0,
+    "days_left": 24,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -205,12 +222,12 @@
    "shares": 800,
    "remaining": 800,
    "entry_px": 3290.0,
-   "last": 3440.0,
-   "pnl_pct": 4.6,
+   "last": 3573.0,
+   "pnl_pct": 8.6,
    "stop": 3092.6,
    "take1": 3948.0,
    "take2": 4606.0,
-   "days_left": 5,
+   "days_left": 4,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -222,12 +239,12 @@
    "shares": 1000,
    "remaining": 500,
    "entry_px": 2743.0,
-   "last": 3410.0,
-   "pnl_pct": 24.3,
+   "last": 3464.0,
+   "pnl_pct": 26.3,
    "stop": 2578.4,
    "take1": null,
    "take2": 3840.2,
-   "days_left": 5,
+   "days_left": 4,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -239,12 +256,12 @@
    "shares": 100,
    "remaining": 100,
    "entry_px": 37060.0,
-   "last": 40300.0,
-   "pnl_pct": 8.7,
+   "last": 39250.0,
+   "pnl_pct": 5.9,
    "stop": 34836.4,
    "take1": 44472.0,
    "take2": 51884.0,
-   "days_left": 19,
+   "days_left": 18,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -256,12 +273,12 @@
    "shares": 300,
    "remaining": 300,
    "entry_px": 7714.0,
-   "last": 8545.0,
-   "pnl_pct": 10.8,
+   "last": 8270.0,
+   "pnl_pct": 7.2,
    "stop": 7251.2,
    "take1": 9256.8,
    "take2": 10799.6,
-   "days_left": 19,
+   "days_left": 18,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -273,12 +290,12 @@
    "shares": 1200,
    "remaining": 1200,
    "entry_px": 2287.0,
-   "last": 2470.0,
-   "pnl_pct": 8.0,
+   "last": 2403.0,
+   "pnl_pct": 5.1,
    "stop": 2149.8,
    "take1": 2744.4,
    "take2": 3201.8,
-   "days_left": 19,
+   "days_left": 18,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -290,12 +307,12 @@
    "shares": 100,
    "remaining": 100,
    "entry_px": 26220.0,
-   "last": 29975.0,
-   "pnl_pct": 14.3,
+   "last": 28885.0,
+   "pnl_pct": 10.2,
    "stop": 24646.8,
    "take1": 31464.0,
    "take2": 36708.0,
-   "days_left": 22,
+   "days_left": 21,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -307,12 +324,12 @@
    "shares": 300,
    "remaining": 300,
    "entry_px": 7482.0,
-   "last": 7825.0,
-   "pnl_pct": 4.6,
+   "last": 7653.0,
+   "pnl_pct": 2.3,
    "stop": 7033.1,
    "take1": 8978.4,
    "take2": 10474.8,
-   "days_left": 22,
+   "days_left": 21,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -324,12 +341,12 @@
    "shares": 1000,
    "remaining": 1000,
    "entry_px": 2930.5,
-   "last": 3046.0,
-   "pnl_pct": 3.9,
+   "last": 3042.0,
+   "pnl_pct": 3.8,
    "stop": 2754.7,
    "take1": 3516.6,
    "take2": 4102.7,
-   "days_left": 22,
+   "days_left": 21,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -341,12 +358,29 @@
    "shares": 300,
    "remaining": 300,
    "entry_px": 8379.0,
-   "last": 9260.0,
-   "pnl_pct": 10.5,
+   "last": 9181.0,
+   "pnl_pct": 9.6,
    "stop": 7876.3,
    "take1": 10054.8,
    "take2": 11730.6,
-   "days_left": 22,
+   "days_left": 21,
+   "time_exit_tomorrow": false,
+   "near_stop": false,
+   "earnings": null
+  },
+  {
+   "sleeve": "L",
+   "code": "285A0",
+   "entry": "2026-12-22",
+   "shares": 300,
+   "remaining": 300,
+   "entry_px": 9200.0,
+   "last": 9150.0,
+   "pnl_pct": -0.5,
+   "stop": 8648.0,
+   "take1": 11040.0,
+   "take2": 12880.0,
+   "days_left": 24,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -356,165 +390,165 @@
   "L": [
    {
     "code": "285A0",
-    "score": 13829.93,
-    "d1": 83.79,
-    "d5": 526.32,
-    "close": 9296.0,
-    "to20": 13829.9
+    "score": 13802.84,
+    "d1": -27.08,
+    "d5": 440.34,
+    "close": 9150.0,
+    "to20": 13802.8
    },
    {
     "code": "68570",
-    "score": 5702.78,
-    "d1": -76.27,
-    "d5": -495.31,
-    "close": 29975.0,
-    "to20": 5702.8
+    "score": 5608.79,
+    "d1": -93.99,
+    "d5": -413.59,
+    "close": 28885.0,
+    "to20": 5608.8
    },
    {
     "code": "99840",
-    "score": 3343.44,
-    "d1": 94.34,
-    "d5": 516.79,
-    "close": 4520.0,
-    "to20": 3343.4
+    "score": 3469.14,
+    "d1": 125.7,
+    "d5": 612.94,
+    "close": 4429.0,
+    "to20": 3469.1
    },
    {
     "code": "69200",
-    "score": 2235.46,
-    "d1": 58.29,
-    "d5": 197.64,
-    "close": 40300.0,
-    "to20": 2235.5
-   },
-   {
-    "code": "80350",
-    "score": 1811.06,
-    "d1": -18.52,
-    "d5": -86.9,
-    "close": 8545.0,
-    "to20": 1811.1
+    "score": 2285.92,
+    "d1": 50.46,
+    "d5": 212.15,
+    "close": 39250.0,
+    "to20": 2285.9
    },
    {
     "code": "40620",
-    "score": 1797.16,
-    "d1": 0.97,
-    "d5": 47.59,
-    "close": 5950.0,
-    "to20": 1797.2
+    "score": 1853.8,
+    "d1": 56.64,
+    "d5": 98.11,
+    "close": 5636.0,
+    "to20": 1853.8
    },
    {
-    "code": "69760",
-    "score": 1482.41,
-    "d1": -10.94,
-    "d5": -22.01,
-    "close": 7825.0,
-    "to20": 1482.4
+    "code": "80350",
+    "score": 1768.97,
+    "d1": -42.09,
+    "d5": -96.11,
+    "close": 8270.0,
+    "to20": 1769.0
    },
    {
     "code": "58030",
-    "score": 1475.31,
-    "d1": 1.78,
-    "d5": -24.56,
-    "close": 2470.0,
-    "to20": 1475.3
+    "score": 1456.52,
+    "d1": -18.79,
+    "d5": -27.35,
+    "close": 2403.0,
+    "to20": 1456.5
+   },
+   {
+    "code": "69760",
+    "score": 1451.26,
+    "d1": -31.15,
+    "d5": -45.65,
+    "close": 7653.0,
+    "to20": 1451.3
    },
    {
     "code": "83060",
-    "score": 1142.19,
-    "d1": -37.57,
-    "d5": 10.0,
-    "close": 3046.0,
-    "to20": 1142.2
+    "score": 1120.41,
+    "d1": -21.78,
+    "d5": -14.84,
+    "close": 3042.0,
+    "to20": 1120.4
    },
    {
     "code": "69810",
-    "score": 1057.92,
-    "d1": -21.43,
-    "d5": -77.91,
-    "close": 5608.0,
-    "to20": 1057.9
+    "score": 1023.15,
+    "d1": -34.77,
+    "d5": -100.91,
+    "close": 5476.0,
+    "to20": 1023.1
    }
   ],
   "G": [
    {
     "code": "27370",
-    "score": 97.16,
-    "d1": 0.06,
-    "d5": -0.26,
-    "close": 24990.0,
-    "to20": 34.1
+    "score": 97.23,
+    "d1": 0.07,
+    "d5": -0.14,
+    "close": 24490.0,
+    "to20": 33.1
    },
    {
     "code": "72790",
-    "score": 91.34,
-    "d1": 0.35,
-    "d5": 0.34,
-    "close": 2025.0,
+    "score": 91.27,
+    "d1": -0.07,
+    "d5": 0.65,
+    "close": 2041.0,
     "to20": 2.5
    },
    {
-    "code": "72390",
-    "score": 90.7,
-    "d1": 0.04,
-    "d5": 0.05,
-    "close": 2360.0,
-    "to20": 2.6
+    "code": "57020",
+    "score": 90.59,
+    "d1": -0.06,
+    "d5": -0.12,
+    "close": 1449.0,
+    "to20": 5.4
    },
    {
-    "code": "57020",
-    "score": 90.65,
-    "d1": 0.03,
-    "d5": -0.09,
-    "close": 1435.0,
-    "to20": 5.4
+    "code": "72390",
+    "score": 90.4,
+    "d1": -0.3,
+    "d5": -0.29,
+    "close": 2430.0,
+    "to20": 2.7
    },
    {
     "code": "66750",
     "score": 89.48,
-    "d1": 0.02,
-    "d5": null,
+    "d1": -0.0,
+    "d5": -0.01,
     "close": 1754.0,
-    "to20": 1.8
+    "to20": 1.9
    },
    {
     "code": "50190",
-    "score": 88.94,
-    "d1": -0.23,
-    "d5": 0.0,
-    "close": 1118.0,
-    "to20": 78.2
+    "score": 88.97,
+    "d1": 0.03,
+    "d5": -0.34,
+    "close": 1119.0,
+    "to20": 76.0
    },
    {
     "code": "98800",
-    "score": 88.0,
-    "d1": 0.01,
-    "d5": -0.49,
-    "close": 3685.0,
-    "to20": 3.7
+    "score": 88.27,
+    "d1": 0.27,
+    "d5": -0.18,
+    "close": 3625.0,
+    "to20": 3.6
    },
    {
     "code": "29750",
-    "score": 87.93,
-    "d1": 0.42,
-    "d5": 0.49,
-    "close": 1041.0,
+    "score": 87.94,
+    "d1": 0.01,
+    "d5": 0.38,
+    "close": 1042.0,
     "to20": 2.5
    },
    {
     "code": "57140",
-    "score": 86.49,
-    "d1": -0.12,
-    "d5": -0.35,
-    "close": 7671.0,
-    "to20": 52.8
+    "score": 86.52,
+    "d1": 0.03,
+    "d5": -0.46,
+    "close": 7694.0,
+    "to20": 52.7
    },
    {
     "code": "57110",
-    "score": 86.41,
-    "d1": -0.03,
-    "d5": -0.56,
-    "close": 3824.0,
-    "to20": 48.6
+    "score": 86.43,
+    "d1": 0.02,
+    "d5": -0.64,
+    "close": 3811.0,
+    "to20": 47.6
    }
   ],
   "R": []
@@ -523,7 +557,7 @@
   "69200 が総資産の10%超"
  ],
  "fetched": [
-  "2026-12-21"
+  "2026-12-22"
  ],
  "config": {
   "L": {

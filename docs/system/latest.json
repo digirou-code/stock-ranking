@@ -1,42 +1,42 @@
 {
- "asof": "2026-12-28",
- "generated_at": "2026-12-29T17:31:37",
+ "asof": "2026-12-29",
+ "generated_at": "2026-12-30T17:17:00",
  "mode": "紙上運用",
  "paper_start": "2026-11-02",
- "value": 30668238.768000014,
+ "value": 31173992.868000016,
  "initial": 30000000.0,
- "cash": 2128407.1680000112,
+ "cash": 2901793.3680000133,
  "perf": [
   {
    "label": "当日",
-   "mine": 0.12,
-   "nikkei": -0.41,
-   "diff": 0.53
+   "mine": 1.65,
+   "nikkei": 1.23,
+   "diff": 0.42
   },
   {
    "label": "月初来",
-   "mine": 3.98,
-   "nikkei": 0.05,
-   "diff": 3.93
+   "mine": 5.7,
+   "nikkei": 1.28,
+   "diff": 4.42
   },
   {
    "label": "年初来",
-   "mine": 2.23,
-   "nikkei": -4.87,
-   "diff": 7.1
+   "mine": 3.91,
+   "nikkei": -3.7,
+   "diff": 7.61
   },
   {
    "label": "開始来",
-   "mine": 2.23,
-   "nikkei": -4.87,
-   "diff": 7.1
+   "mine": 3.91,
+   "nikkei": -3.7,
+   "diff": 7.61
   }
  ],
- "dd": -0.036351525177824806,
+ "dd": -0.02045986701033342,
  "brake_scale": 1.0,
- "open_risk_pct": 0.05984823627743314,
+ "open_risk_pct": 0.09105217968127746,
  "sleeve_mv": {
-  "L": 19766400.0
+  "L": 28300500.0
  },
  "orders": {
   "buy": [],
@@ -49,12 +49,12 @@
     "shares": 100,
     "remaining": 100,
     "entry_px": 37060.0,
-    "last": 37220.0,
-    "pnl_pct": 0.4,
+    "last": 37850.0,
+    "pnl_pct": 2.1,
     "stop": 34836.4,
     "take1": 44472.0,
     "take2": 51884.0,
-    "days_left": 14,
+    "days_left": 13,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -66,12 +66,12 @@
     "shares": 300,
     "remaining": 300,
     "entry_px": 7714.0,
-    "last": 7987.0,
-    "pnl_pct": 3.5,
+    "last": 8220.0,
+    "pnl_pct": 6.6,
     "stop": 7251.2,
     "take1": 9256.8,
     "take2": 10799.6,
-    "days_left": 14,
+    "days_left": 13,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -83,12 +83,12 @@
     "shares": 1200,
     "remaining": 1200,
     "entry_px": 2287.0,
-    "last": 2394.0,
-    "pnl_pct": 4.7,
+    "last": 2522.0,
+    "pnl_pct": 10.3,
     "stop": 2149.8,
     "take1": 2744.4,
     "take2": 3201.8,
-    "days_left": 14,
+    "days_left": 13,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -100,12 +100,12 @@
     "shares": 100,
     "remaining": 100,
     "entry_px": 26220.0,
-    "last": 26340.0,
-    "pnl_pct": 0.5,
+    "last": 27200.0,
+    "pnl_pct": 3.7,
     "stop": 24646.8,
     "take1": 31464.0,
     "take2": 36708.0,
-    "days_left": 17,
+    "days_left": 16,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -117,12 +117,12 @@
     "shares": 300,
     "remaining": 300,
     "entry_px": 7482.0,
-    "last": 7499.0,
-    "pnl_pct": 0.2,
+    "last": 7656.0,
+    "pnl_pct": 2.3,
     "stop": 7033.1,
     "take1": 8978.4,
     "take2": 10474.8,
-    "days_left": 17,
+    "days_left": 16,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -134,12 +134,12 @@
     "shares": 1000,
     "remaining": 1000,
     "entry_px": 2930.5,
-    "last": 3070.0,
-    "pnl_pct": 4.8,
+    "last": 3100.0,
+    "pnl_pct": 5.8,
     "stop": 2754.7,
     "take1": 3516.6,
     "take2": 4102.7,
-    "days_left": 17,
+    "days_left": 16,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -151,12 +151,63 @@
     "shares": 300,
     "remaining": 300,
     "entry_px": 8379.0,
-    "last": 9406.0,
-    "pnl_pct": 12.3,
+    "last": 9548.0,
+    "pnl_pct": 14.0,
     "stop": 7876.3,
     "take1": 10054.8,
     "take2": 11730.6,
-    "days_left": 17,
+    "days_left": 16,
+    "time_exit_tomorrow": false,
+    "near_stop": false,
+    "earnings": null
+   },
+   {
+    "sleeve": "L",
+    "code": "285A0",
+    "entry": "2026-12-29",
+    "shares": 300,
+    "remaining": 300,
+    "entry_px": 8680.0,
+    "last": 8724.0,
+    "pnl_pct": 0.5,
+    "stop": 8159.2,
+    "take1": 10416.0,
+    "take2": 12152.0,
+    "days_left": 24,
+    "time_exit_tomorrow": false,
+    "near_stop": false,
+    "earnings": null
+   },
+   {
+    "sleeve": "L",
+    "code": "99840",
+    "entry": "2026-12-29",
+    "shares": 600,
+    "remaining": 600,
+    "entry_px": 4388.0,
+    "last": 4377.0,
+    "pnl_pct": -0.3,
+    "stop": 4124.7,
+    "take1": 5265.6,
+    "take2": 6143.2,
+    "days_left": 24,
+    "time_exit_tomorrow": false,
+    "near_stop": false,
+    "earnings": null
+   },
+   {
+    "sleeve": "L",
+    "code": "40620",
+    "entry": "2026-12-29",
+    "shares": 500,
+    "remaining": 500,
+    "entry_px": 5550.0,
+    "last": 5597.0,
+    "pnl_pct": 0.8,
+    "stop": 5217.0,
+    "take1": 6660.0,
+    "take2": 7770.0,
+    "days_left": 24,
     "time_exit_tomorrow": false,
     "near_stop": false,
     "earnings": null
@@ -171,12 +222,12 @@
    "shares": 100,
    "remaining": 100,
    "entry_px": 37060.0,
-   "last": 37220.0,
-   "pnl_pct": 0.4,
+   "last": 37850.0,
+   "pnl_pct": 2.1,
    "stop": 34836.4,
    "take1": 44472.0,
    "take2": 51884.0,
-   "days_left": 14,
+   "days_left": 13,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -188,12 +239,12 @@
    "shares": 300,
    "remaining": 300,
    "entry_px": 7714.0,
-   "last": 7987.0,
-   "pnl_pct": 3.5,
+   "last": 8220.0,
+   "pnl_pct": 6.6,
    "stop": 7251.2,
    "take1": 9256.8,
    "take2": 10799.6,
-   "days_left": 14,
+   "days_left": 13,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -205,12 +256,12 @@
    "shares": 1200,
    "remaining": 1200,
    "entry_px": 2287.0,
-   "last": 2394.0,
-   "pnl_pct": 4.7,
+   "last": 2522.0,
+   "pnl_pct": 10.3,
    "stop": 2149.8,
    "take1": 2744.4,
    "take2": 3201.8,
-   "days_left": 14,
+   "days_left": 13,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -222,12 +273,12 @@
    "shares": 100,
    "remaining": 100,
    "entry_px": 26220.0,
-   "last": 26340.0,
-   "pnl_pct": 0.5,
+   "last": 27200.0,
+   "pnl_pct": 3.7,
    "stop": 24646.8,
    "take1": 31464.0,
    "take2": 36708.0,
-   "days_left": 17,
+   "days_left": 16,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -239,12 +290,12 @@
    "shares": 300,
    "remaining": 300,
    "entry_px": 7482.0,
-   "last": 7499.0,
-   "pnl_pct": 0.2,
+   "last": 7656.0,
+   "pnl_pct": 2.3,
    "stop": 7033.1,
    "take1": 8978.4,
    "take2": 10474.8,
-   "days_left": 17,
+   "days_left": 16,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -256,12 +307,12 @@
    "shares": 1000,
    "remaining": 1000,
    "entry_px": 2930.5,
-   "last": 3070.0,
-   "pnl_pct": 4.8,
+   "last": 3100.0,
+   "pnl_pct": 5.8,
    "stop": 2754.7,
    "take1": 3516.6,
    "take2": 4102.7,
-   "days_left": 17,
+   "days_left": 16,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -273,12 +324,63 @@
    "shares": 300,
    "remaining": 300,
    "entry_px": 8379.0,
-   "last": 9406.0,
-   "pnl_pct": 12.3,
+   "last": 9548.0,
+   "pnl_pct": 14.0,
    "stop": 7876.3,
    "take1": 10054.8,
    "take2": 11730.6,
-   "days_left": 17,
+   "days_left": 16,
+   "time_exit_tomorrow": false,
+   "near_stop": false,
+   "earnings": null
+  },
+  {
+   "sleeve": "L",
+   "code": "285A0",
+   "entry": "2026-12-29",
+   "shares": 300,
+   "remaining": 300,
+   "entry_px": 8680.0,
+   "last": 8724.0,
+   "pnl_pct": 0.5,
+   "stop": 8159.2,
+   "take1": 10416.0,
+   "take2": 12152.0,
+   "days_left": 24,
+   "time_exit_tomorrow": false,
+   "near_stop": false,
+   "earnings": null
+  },
+  {
+   "sleeve": "L",
+   "code": "99840",
+   "entry": "2026-12-29",
+   "shares": 600,
+   "remaining": 600,
+   "entry_px": 4388.0,
+   "last": 4377.0,
+   "pnl_pct": -0.3,
+   "stop": 4124.7,
+   "take1": 5265.6,
+   "take2": 6143.2,
+   "days_left": 24,
+   "time_exit_tomorrow": false,
+   "near_stop": false,
+   "earnings": null
+  },
+  {
+   "sleeve": "L",
+   "code": "40620",
+   "entry": "2026-12-29",
+   "shares": 500,
+   "remaining": 500,
+   "entry_px": 5550.0,
+   "last": 5597.0,
+   "pnl_pct": 0.8,
+   "stop": 5217.0,
+   "take1": 6660.0,
+   "take2": 7770.0,
+   "days_left": 24,
    "time_exit_tomorrow": false,
    "near_stop": false,
    "earnings": null
@@ -288,176 +390,174 @@
   "L": [
    {
     "code": "285A0",
-    "score": 13096.74,
-    "d1": -422.35,
-    "d5": -733.18,
-    "close": 8560.0,
-    "to20": 13096.7
+    "score": 12749.46,
+    "d1": -347.28,
+    "d5": -1053.38,
+    "close": 8724.0,
+    "to20": 12749.5
    },
    {
     "code": "68570",
-    "score": 5177.45,
-    "d1": -129.9,
-    "d5": -525.33,
-    "close": 26340.0,
-    "to20": 5177.5
+    "score": 5034.91,
+    "d1": -142.55,
+    "d5": -573.89,
+    "close": 27200.0,
+    "to20": 5034.9
    },
    {
     "code": "99840",
-    "score": 3689.65,
-    "d1": 79.4,
-    "d5": 346.21,
-    "close": 4335.0,
-    "to20": 3689.6
+    "score": 3703.42,
+    "d1": 13.77,
+    "d5": 234.28,
+    "close": 4377.0,
+    "to20": 3703.4
    },
    {
     "code": "69200",
-    "score": 2270.35,
-    "d1": -35.24,
-    "d5": 34.89,
-    "close": 37220.0,
-    "to20": 2270.3
+    "score": 2287.61,
+    "d1": 17.26,
+    "d5": 1.69,
+    "close": 37850.0,
+    "to20": 2287.6
    },
    {
     "code": "40620",
-    "score": 1759.95,
-    "d1": -43.38,
-    "d5": -37.21,
-    "close": 5464.0,
-    "to20": 1760.0
+    "score": 1680.29,
+    "d1": -79.67,
+    "d5": -173.51,
+    "close": 5597.0,
+    "to20": 1680.3
    },
    {
     "code": "80350",
-    "score": 1585.76,
-    "d1": -56.07,
-    "d5": -225.3,
-    "close": 7987.0,
-    "to20": 1585.8
-   },
-   {
-    "code": "69760",
-    "score": 1355.55,
-    "d1": -34.06,
-    "d5": -126.86,
-    "close": 7499.0,
-    "to20": 1355.6
+    "score": 1564.02,
+    "d1": -21.74,
+    "d5": -204.95,
+    "close": 8220.0,
+    "to20": 1564.0
    },
    {
     "code": "58030",
-    "score": 1354.43,
-    "d1": -31.72,
-    "d5": -120.88,
-    "close": 2394.0,
-    "to20": 1354.4
+    "score": 1332.25,
+    "d1": -22.18,
+    "d5": -124.27,
+    "close": 2522.0,
+    "to20": 1332.2
+   },
+   {
+    "code": "69760",
+    "score": 1309.13,
+    "d1": -46.43,
+    "d5": -142.14,
+    "close": 7656.0,
+    "to20": 1309.1
    },
    {
     "code": "83060",
-    "score": 1052.23,
-    "d1": -26.56,
-    "d5": -89.97,
-    "close": 3070.0,
-    "to20": 1052.2
+    "score": 1039.07,
+    "d1": -13.16,
+    "d5": -81.35,
+    "close": 3100.0,
+    "to20": 1039.1
    },
    {
-    "code": "58010",
-    "score": 943.31,
-    "d1": -36.63,
-    "d5": -45.64,
-    "close": 1987.0,
-    "to20": 943.3
+    "code": "61460",
+    "score": 933.11,
+    "d1": -9.05,
+    "d5": -50.94,
+    "close": 46660.0,
+    "to20": 933.1
    }
   ],
   "G": [
    {
     "code": "27370",
-    "score": 97.1,
-    "d1": -0.16,
-    "d5": -0.06,
-    "close": 25350.0,
-    "to20": 28.9
+    "score": 97.0,
+    "d1": -0.1,
+    "d5": -0.23,
+    "close": 26010.0,
+    "to20": 27.9
    },
    {
     "code": "72790",
-    "score": 91.18,
-    "d1": -0.07,
-    "d5": -0.16,
-    "close": 2075.0,
-    "to20": 2.1
+    "score": 91.22,
+    "d1": 0.05,
+    "d5": -0.04,
+    "close": 2085.0,
+    "to20": 1.9
    },
    {
     "code": "57020",
-    "score": 90.45,
-    "d1": -0.09,
-    "d5": -0.2,
-    "close": 1502.0,
+    "score": 90.4,
+    "d1": -0.05,
+    "d5": -0.19,
+    "close": 1521.0,
     "to20": 4.9
    },
    {
     "code": "72390",
-    "score": 90.02,
-    "d1": -0.44,
-    "d5": -0.68,
-    "close": 2547.0,
-    "to20": 3.0
+    "score": 89.71,
+    "d1": -0.31,
+    "d5": -0.69,
+    "close": 2625.0,
+    "to20": 3.2
    },
    {
     "code": "66750",
-    "score": 89.42,
-    "d1": -0.07,
+    "score": 89.41,
+    "d1": -0.0,
     "d5": -0.06,
     "close": 1836.0,
     "to20": 1.7
    },
    {
     "code": "50190",
-    "score": 88.65,
-    "d1": -0.1,
-    "d5": -0.3,
-    "close": 1156.5,
-    "to20": 66.0
-   },
-   {
-    "code": "98800",
-    "score": 88.5,
-    "d1": -0.05,
-    "d5": 0.5,
-    "close": 3590.0,
-    "to20": 3.3
+    "score": 88.46,
+    "d1": -0.18,
+    "d5": -0.51,
+    "close": 1182.5,
+    "to20": 64.6
    },
    {
     "code": "49710",
-    "score": 88.49,
-    "d1": 20.48,
-    "d5": 22.23,
-    "close": 1713.3333740234375,
-    "to20": 14.3
+    "score": 88.4,
+    "d1": -0.09,
+    "d5": 21.23,
+    "close": 1754.0,
+    "to20": 13.5
    },
    {
     "code": "29750",
-    "score": 88.4,
-    "d1": -0.23,
-    "d5": 0.47,
-    "close": 1018.0,
-    "to20": 2.8
+    "score": 88.28,
+    "d1": -0.12,
+    "d5": 0.34,
+    "close": 1030.0,
+    "to20": 2.7
+   },
+   {
+    "code": "98800",
+    "score": 87.92,
+    "d1": -0.58,
+    "d5": -0.35,
+    "close": 3775.0,
+    "to20": 3.4
    },
    {
     "code": "68560",
     "score": 87.21,
-    "d1": 16.53,
-    "d5": 17.23,
-    "close": 4085.0,
-    "to20": 45.2
+    "d1": -0.0,
+    "d5": 16.97,
+    "close": 4038.0,
+    "to20": 44.7
    }
   ],
   "R": []
  },
  "warnings": [
-  "前日比±50%超で分割調整のない銘柄: 33710, 34900, 41240, 49710, 63050, 64650, 64900, 65070, 68560, 71100",
-  "69200 が総資産の10%超",
-  "83060 が総資産の10%超"
+  "69200 が総資産の10%超"
  ],
  "fetched": [
-  "2026-12-28"
+  "2026-12-29"
  ],
  "config": {
   "L": {
